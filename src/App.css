@@ -1,0 +1,87 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background-color: aliceblue;
+}
+.password-generator{
+    background-color: white;
+    max-width: 500px;
+    margin: 50px auto;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+h2{
+    margin-bottom: 2px;
+    text-align: center;
+    color: #007bff;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 25px;
+}
+.input-group,.checkbox-group,.generated-password{
+    margin: 15px;
+
+}
+.checkbox-group{
+   
+    align-items: center;
+}
+.checkbox-group input{
+    margin-right: 5px;
+    padding: 5px;
+}
+.input-group label {
+    display: block;
+    font-weight: bold;
+    
+}
+input[type ="number"]{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.gbtn{
+    padding: 10px ;
+    border-radius: 4px;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    border: none;
+    font-size: 15px;
+}
+.gbtn:hover{
+    background-color: rgb(15, 90, 151);
+}
+.generate-password{
+    margin-top: 10px;
+    display: flex;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    overflow: hidden;
+}
+input[type = "text"]
+{
+    border: none;
+    flex: 1;
+    padding: 8px;
+}
+.copy-btn{
+    padding: 7px;
+    border: none;
+    background-color: green;
+    color: #fff;
+    cursor: pointer;
+
+}
+.copy-btn:hover{
+    background-color: rgb(2, 54, 2);
+
+}
